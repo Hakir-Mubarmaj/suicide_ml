@@ -1,0 +1,4 @@
+optimism {'C': 0.1, 'auc_apparent': 0.8745237040319007, 'auc_corrected': 0.848799982980181, 'optimism_auc': 0.0257237210517197, 'slope_apparent': 1.1958384742310575, 'slope_corrected': 1.0037524006425156, 'B': 300}
+iecv/shift/flag2 done
+{'n': 416, 'events': 111, 'candidate_params': 28, 'epv': 3.9642857142857144, 'r2cs_apparent': 0.3286257172585376, 'max_r2cs': 0.6865622309951224, 'n_required_shrink09': 616.264611461424}
+done

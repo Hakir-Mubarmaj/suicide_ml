@@ -1,0 +1,16 @@
+split_by,held_out,n,events,AUC,CI,cal_slope,CITL
+graduatinginstitution,1,321,77,0.834,0.779-0.886,0.8,-0.34
+graduatinginstitution,2,65,20,0.93,0.855-0.986,2.06,0.09
+graduatinginstitution,3,26,11,0.842,0.649-0.976,0.93,0.6
+Residentialarea,1,211,60,0.877,0.822-0.923,1.57,-0.05
+Residentialarea,2,205,51,0.807,0.728-0.877,0.6,0.24
+Gender,1,270,63,0.824,0.765-0.883,1.14,-0.43
+Gender,2,146,48,0.824,0.751-0.892,1.01,0.43
+Relationshipstatus,1,245,52,0.797,0.731-0.858,1.33,-0.06
+Relationshipstatus,2,101,35,0.831,0.733-0.910,0.88,0.05
+Relationshipstatus,3,66,20,0.921,0.839-0.983,2.11,-0.21
+Themostrecentdegreeattained,1,296,56,0.791,0.723-0.853,0.71,-1.06
+Themostrecentdegreeattained,2,120,55,0.85,0.774-0.909,1.05,0.81
+graduation-time shift,train<=median -> test>median,154,56,0.88,0.823-0.934,1.8,0.03
+graduation-time shift,train>median -> test<=median,262,55,0.782,0.711-0.847,0.75,0.08
+job-seeker flag,flag=2 (undocumented),47,7,0.711,0.524-0.865,0.72,-0.05

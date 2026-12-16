@@ -1,0 +1,39 @@
+variable,positive,negative,p
+Age,26 [25-28],25 [24-26],0.0
+Familysize,5 [4-6],5 [4-6],0.3876
+yearspassedaftergraduation,2 [1-2],1 [1-2],0.0001
+DEP,28 [21-34],14 [8-24],0.0
+ANX,26 [18-30],14 [6-20],0.0
+STR,28 [20-34],16 [10-24],0.0
+ISI,18 [12-21],10 [5-14],0.0
+SBQ,12 [10-14],3 [3-5],0.0
+Gender = 1,63 (56.8%),207 (67.9%),0.0472
+Gender = 2,48 (43.2%),98 (32.1%),
+Residentialarea = 1,60 (54.1%),151 (49.5%),0.4781
+Residentialarea = 2,51 (45.9%),154 (50.5%),
+Themostrecentdegreeattained = 1,56 (50.5%),240 (78.7%),0.0
+Themostrecentdegreeattained = 2,55 (49.5%),65 (21.3%),
+everattemptajobtest = 1,90 (81.1%),193 (63.3%),0.0009
+everattemptajobtest = 2,21 (18.9%),112 (36.7%),
+currentlyunemployedandlookingforajob = 1,42 (37.8%),46 (15.1%),0.0
+currentlyunemployedandlookingforajob = 2,69 (62.2%),259 (84.9%),
+familyenvironmentfriendly = 1,69 (62.2%),257 (84.3%),0.0
+familyenvironmentfriendly = 2,17 (15.3%),23 (7.5%),
+familyenvironmentfriendly = 3,25 (22.5%),25 (8.2%),
+Relationshipstatus = 1,52 (46.8%),193 (63.3%),0.0004
+Relationshipstatus = 2,35 (31.5%),66 (21.6%),
+Relationshipstatus = 3,20 (18.0%),46 (15.1%),
+Relationshipstatus = 4,4 (3.6%),0 (0.0%),
+graduatinginstitution = 1,77 (69.4%),244 (80.0%),0.0207
+graduatinginstitution = 2,20 (18.0%),45 (14.8%),
+graduatinginstitution = 3,11 (9.9%),15 (4.9%),
+graduatinginstitution = 5,3 (2.7%),1 (0.3%),
+involvedinanyparttimework = 1,53 (47.7%),115 (37.7%),0.0029
+involvedinanyparttimework = 2,24 (21.6%),41 (13.4%),
+involvedinanyparttimework = 3,34 (30.6%),149 (48.9%),
+Desirablejob = 1,36 (32.4%),141 (46.2%),0.0006
+Desirablejob = 2,8 (7.2%),26 (8.5%),
+Desirablejob = 3,27 (24.3%),71 (23.3%),
+Desirablejob = 4,34 (30.6%),38 (12.5%),
+Desirablejob = 5,3 (2.7%),21 (6.9%),
+Desirablejob = 6,3 (2.7%),8 (2.6%),

@@ -1,0 +1,15 @@
+N 416 pos 111 prev 0.2668269230769231
+LR    Covariates       AUC 0.707 [0.652-0.766] slope 0.92 9s
+LR    Clinical scales  AUC 0.827 [0.783-0.870] slope 1.00 3s
+LR    Full             AUC 0.841 [0.796-0.886] slope 1.02 5s
+LR    ISI only         AUC 0.780 [0.727-0.824] slope 1.01 3s
+LR    ISI + Anxiety    AUC 0.832 [0.790-0.873] slope 1.02 3s
+ENet  Covariates       AUC 0.704 [0.650-0.766] slope 0.90 7s
+ENet  Clinical scales  AUC 0.827 [0.783-0.870] slope 1.00 4s
+ENet  Full             AUC 0.845 [0.802-0.890] slope 1.00 7s
+RF    Covariates       AUC 0.708 [0.645-0.764] slope 1.29 66s
+RF    Clinical scales  AUC 0.804 [0.757-0.852] slope 0.92 66s
+RF    Full             AUC 0.834 [0.788-0.880] slope 1.23 68s
+XGB   Covariates       AUC 0.700 [0.638-0.759] slope 0.89 6s
+XGB   Clinical scales  AUC 0.803 [0.758-0.850] slope 0.83 5s
+XGB   Full             AUC 0.833 [0.788-0.880] slope 0.93 6s

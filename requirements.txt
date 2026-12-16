@@ -1,0 +1,10 @@
+scikit-learn==1.9.1
+xgboost
+imbalanced-learn==0.14.2
+statsmodels==0.15.0
+matplotlib
+scipy
+pandas
+openpyxl
+joblib
+tabulate
